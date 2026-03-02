@@ -1,0 +1,7 @@
+services:
+  markdown-tts:
+    image: casmedlin/markdown-tts:latest
+    container_name: markdown-tts
+    ports:
+      - "8383:80"
+    restart: always

@@ -1,0 +1,17 @@
+{
+  "name": "Markdown TTS",
+  "short_name": "MD TTS",
+  "description": "Convert Markdown to Speech and send to Obsidian.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#007aff",
+  "icons": [
+    {
+      "src": "/bible.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
